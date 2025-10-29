@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Resultado TMB{% endblock %}
+{% block content %}
+<div class="alert alert-success">
+
+    <h4>Resultados</h4>
+    
+    <p><strong>Tasa Metabólica Basal (TMB):</strong> {{ tmb }} kcal/día</p>
+    <p><strong>Gasto Energético Total (GET):</strong> {{ get }} kcal/día</p>
+</div>
+<a href="/tmb" class="btn btn-secondary">Volver</a>
+{% endblock %}
